@@ -1,0 +1,6 @@
+{
+  "name": "POLICYAI",
+  "description": "AI-powered enterprise policy compliance assessment system using Retrieval-Augmented Generation (RAG) and Google Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
